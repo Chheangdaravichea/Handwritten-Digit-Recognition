@@ -1,8 +1,18 @@
 
+# Virtual environment
 .venv/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Dataset
 data/
+
+# Trained model weights
 models/*.pth
 models/*.pt
+
+# Jupyter
 .ipynb_checkpoints/
+
