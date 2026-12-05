@@ -135,3 +135,77 @@ print("Optimizer: Adam")
 print("Learning rate: 0.001")
 
 print("Batch label shape:", labels.shape)
+
+
+
+# ==========================================
+# 10. TRAIN THE MODEL
+# ==========================================
+
+print("\n--- Start Training ---")
+
+for epoch in range(num_epochs):
+
+    model.train()
+    running_loss = 0.0
+
+    for images, labels in train_loader:
+
+        images = images.to(device)
+        labels = labels.to(device)
+
+        outputs = model(images)
+        loss = criterion(outputs, labels)
+
+        optimizer.zero_grad()
+        loss.backward()
+        optimizer.step()
+
+        running_loss += loss.item()
+
+    average_loss = running_loss / len(train_loader)
+
+    print(
+        f"Epoch [{epoch + 1}/{num_epochs}], "
+        f"Loss: {average_loss:.4f}"
+    )
+
+
+# ==========================================
+# 11. EVALUATE THE MODEL
+# ==========================================
+
+model.eval()
+
+correct = 0
+total = 0
+
+print("\n--- Model Evaluation ---")
+
+with torch.no_grad():
+
+    for images, labels in test_loader:
+
+        images = images.to(device)
+        labels = labels.to(device)
+
+        outputs = model(images)
+        predicted = outputs.argmax(dim=1)
+
+        correct += (predicted == labels).sum().item()
+        total += labels.size(0)
+
+
+accuracy = 100 * correct / total
+
+print("Correct predictions:", correct)
+print("Total predictions:", total)
+print(f"Test Accuracy: {accuracy:.2f}%")
+
+# ==========================================
+# 12. SAVE THE TRAINED MODEL
+# ==========================================
+
+torch.save(model.state_dict(),"models/digit.pth")
+
+print("Model saved successfully!");
