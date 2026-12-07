@@ -206,6 +206,6 @@ print(f"Test Accuracy: {accuracy:.2f}%")
 # 12. SAVE THE TRAINED MODEL
 # ==========================================
 
-torch.save(model.state_dict(),"models/digit.pth")
+torch.save(model.state_dict(),"models/digit_models.pth")
 
 print("Model saved successfully!");
