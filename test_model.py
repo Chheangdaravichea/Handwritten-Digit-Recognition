@@ -34,7 +34,7 @@ model = DigitRecognitionModel().to(device)
 # 4. Load saved parameters
 model.load_state_dict(
     torch.load(
-        "models/digit.pth",
+        "models/digit_models.pth",
         map_location=device,
         weights_only=True
     )
