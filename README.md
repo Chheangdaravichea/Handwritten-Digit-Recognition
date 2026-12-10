@@ -281,7 +281,7 @@ Open the local URL provided by Streamlit to use DigitIQ.
 
 **Chheang Daravichea**
 
-Computer Science Student | Machine Learning Enthusiast
+Computer Science Student
 
 - GitHub: [@Chheangdaravichea](https://github.com/Chheangdaravichea)
 
