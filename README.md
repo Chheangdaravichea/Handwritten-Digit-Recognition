@@ -14,7 +14,7 @@ The project includes model training, evaluation, prediction, and an interactive 
 
 Try drawing your own handwritten digits and see how the trained MLP model classifies them.
 
-🔗 **Streamlit App:** [Add your Streamlit deployment URL here]
+🔗 **Streamlit App:** https://handwritten-digit-recognition-vichea.streamlit.app/
 
 ## 📌 Project Overview
 
