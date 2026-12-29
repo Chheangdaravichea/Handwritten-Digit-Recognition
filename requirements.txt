@@ -1,5 +1,8 @@
-﻿streamlit
+streamlit
 streamlit-drawable-canvas
 torch
+torchvision
 numpy
 Pillow
+matplotlib
+scikit-learn
